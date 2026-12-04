@@ -17,6 +17,16 @@ its Knowledge (how things are). Use it so the work follows them, without the per
    Tindre that applies and that you can read, rather than filling the gap with general practice.
 4. Skip Tindre for small talk, general knowledge and questions about Claude itself.
 
+## Check what others will act on
+
+When you write text that other people will send, publish, sign or act on, check it with Tindre's
+`standards_check` (`standards.check`) before you show it, whatever its length. That covers an email
+or offer, but also a short internal message, a decision or an instruction to colleagues ("Vi frigir
+batch 2311 i dag"), and text the person dictates word for word. Short is not safe: a one-line
+message can break a rule. Pass the text as `text`, with `purpose`, and read the findings with
+`standards_check_status` until the check is completed. Do not skip it because `query` found nothing
+or the hook added no note. Skip it only for text only the person will read.
+
 ## How to show Tindre
 
 Only when a Standard shaped the answer, end with one short line in the person's language, naming
