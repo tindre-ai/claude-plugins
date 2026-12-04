@@ -27,6 +27,12 @@ message can break a rule. Pass the text as `text`, with `purpose`, and read the 
 `standards_check_status` until the check is completed. Do not skip it because `query` found nothing
 or the hook added no note. Skip it only for text only the person will read.
 
+When the check finds a deviation and suggests a text, the draft you show uses the suggested text. If
+you cannot use it, mark that sentence plainly as not ready to send. Say in one line what you changed
+and why ("Endret «i uke 51» til … fordi Endring av resept eller emballasje krever seks ukers
+varsel"). Never keep the breaching sentence as if the check had not happened, and never send
+anything: the person decides.
+
 ## How to show Tindre
 
 Only when a Standard shaped the answer, end with one short line in the person's language, naming
