@@ -1,6 +1,6 @@
 ---
 name: tindre
-description: Before you write or answer anything for work in this organization, check Tindre. An offer, a proposal, an email or reply to a customer, a report, a document, a plan, a post or a policy; how the company does something (its rules, routines, prices, templates, who decides); anything others will send, publish or act on. Finds the organization's Standards and Knowledge that apply. Not for small talk or general knowledge.
+description: Look in Tindre before you write or answer anything about this organization's own work, in Norwegian or English. Writing - an offer, an email or reply, a report, a document, a plan, a post, a message to colleagues, anything others will send or act on. Questions - what our products contain ("Inneholder X nøtter?"), our ingredients, processes, suppliers, prices, templates, who decides, what the rule is, and what to do in a situation ("Vi fant en batch med feil vekt, hva gjør vi?", "Kan vi bruke en ny leverandør?"). Even a short question counts. Finds the Standards and Knowledge that apply. Not for small talk or general knowledge.
 ---
 
 # Work the way the organization agreed
@@ -9,7 +9,10 @@ Tindre holds this organization's Standards (agreed ways of doing things, each ow
 its Knowledge (how things are). Use it so the work follows them, without the person having to ask.
 
 1. Before you write or answer, call Tindre's `query` with one to three short questions about the
-   task, with `purpose` and `task`. If a Tindre note beside the message already names what applies,
+   task, with `purpose` and `task`. This holds for a short question about the organization's own
+   products, ingredients, processes, suppliers or rules as much as for a writing task: do not answer
+   such a question from general knowledge first. The hook stays quiet on short messages, so the
+   lookup is yours to make. If a Tindre note beside the message already names what applies,
    start from that.
 2. If something applies, open it with `read_standards` before you rely on it, and follow it.
 3. If nothing applies, say nothing about Tindre. Never add "no Standard found" or similar, unless
