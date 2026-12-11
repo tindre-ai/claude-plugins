@@ -7,7 +7,7 @@ With this plugin, Claude checks your organization's Standards and Knowledge in
 a document, or answering how your company does something or what to do in a situation, including
 short questions and short messages to colleagues. When a Standard applies, Claude follows it and
 names it in one short line, linked to Tindre; before you use a draft others will act on, Claude
-checks it against your Standards and shows the corrected text. When nothing applies, Claude says
+checks it against your Standards and points out what to change. When nothing applies, Claude says
 nothing about Tindre. It works in Claude chat, Cowork and Claude Code. Your organization needs a Tindre account.
 
 ## Install
