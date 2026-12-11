@@ -1,7 +1,7 @@
 {
   "name": "tindre",
   "displayName": "Tindre",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "The operating system for AI in your organization, in Claude.",
   "icon": "./assets/icon.png",
   "author": {
