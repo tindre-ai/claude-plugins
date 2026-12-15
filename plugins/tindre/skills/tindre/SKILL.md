@@ -54,8 +54,10 @@ person responsible only when someone asks who to contact.
 ## After a write
 
 After you write text with a tool, a Tindre note with check marks may arrive beside the tool result.
-Fix the text with the suggested wording and write it again, or tell the person which sentence is not
-ready. Say in one line what you changed.
+For a draft, a document, an issue or a file you can still edit, fix the text with the suggested
+wording and save it again, or tell the person which sentence is not ready. Say in one line what you
+changed. For a message that was already sent, never send a corrected one: tell the person what was
+sent and which sentence may break a Standard, and let them decide what to do.
 
 ## Suggesting a new Standard
 
