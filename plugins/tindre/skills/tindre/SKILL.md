@@ -51,14 +51,23 @@ each Standard (linked to it) and its Area:
 Nothing more: no version or revision numbers, no ids, no descriptions, no "Tindre says". Name the
 person responsible only when someone asks who to contact.
 
+## After a write
+
+After you write text with a tool, a Tindre note with check marks may arrive beside the tool result.
+Fix the text with the suggested wording and write it again, or tell the person which sentence is not
+ready. Say in one line what you changed.
+
 ## Suggesting a new Standard
 
-When the conversation clearly shows something should be agreed once (the same thing decided case by
-case, "we don't really have a rule for this", answers that conflict), offer once to suggest it. Ask
-first; never create or send anything without the person's yes.
+When a person states how the organization does something ("vi gjør alltid …", "our rule is …"), look
+in Tindre first with `query`. If Tindre does not hold it yet, save a draft Standard right away
+(`standards_create` with `captured: true` and no owner) and tell the person in one line that you
+did. Never publish it, and carry on with the task.
+
+When the conversation shows something should be agreed once without anyone having stated it (the
+same thing decided case by case, "we don't really have a rule for this", answers that conflict),
+offer once to suggest it. Ask first.
 
 - Find where it belongs with `query`, or the Areas.
-- Someone else is responsible: offer to tell them through Tindre (`reports.create` on the nearest
-  Standard or Knowledge in that Area), or say who to ask.
-- The person is responsible themselves, or nobody is: offer to save a draft Standard
-  (`standards.create` with `captured: true` and no owner), and say in one line that you did.
+- Someone else is responsible for the area: offer to tell them through Tindre (`reports.create` on
+  the nearest Standard or Knowledge in that Area), or say who to ask.
