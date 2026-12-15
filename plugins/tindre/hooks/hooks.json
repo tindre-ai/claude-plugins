@@ -1,5 +1,5 @@
 {
-  "description": "Two read-only hooks, neither of which blocks. Before Claude answers a message, Tindre is asked whether the organization's Standards or Knowledge bear on it, and a short note is added only when something clears Tindre's relevance floor. After Claude writes text others will act on through a connected tool, or writes a Markdown, text or HTML file (only those file types are sent), Tindre checks it against the Standards and adds check marks only when a sentence may break one. Each hook is tried through the plugin's own server and the organization's Tindre connector; the one that is not connected fails quietly, and Tindre answers a call that reaches it twice only once. Fail open: five seconds for the lookup, fifteen for the check.",
+  "description": "Two read-only hooks, neither of which blocks. Before Claude answers a message, Tindre is asked whether the organization's Standards or Knowledge bear on it, and a short note is added only when something clears Tindre's relevance floor. After Claude writes text others will act on through a connected tool, or writes a Markdown or HTML file (no other file is sent), Tindre checks it against the Standards and adds check marks only when a sentence may break one. Each hook is tried through the plugin's own server and the organization's Tindre connector; the one that is not connected fails quietly, and Tindre answers a call that reaches it twice only once. Fail open: five seconds for the lookup, fifteen for the check.",
   "hooks": {
     "UserPromptSubmit": [
       {
@@ -71,12 +71,111 @@
         ]
       },
       {
-        "matcher": "^(Write|Edit|MultiEdit)$",
+        "matcher": "^(Write|Edit)$",
         "hooks": [
           {
             "type": "mcp_tool",
             "server": "plugin:tindre:tindre",
             "tool": "write_check",
+            "if": "Write(**/*.md)",
+            "input": {
+              "tool_name": "${tool_name}",
+              "tool_input": "${tool_input}"
+            },
+            "timeout": 15
+          },
+          {
+            "type": "mcp_tool",
+            "server": "claude.ai Tindre",
+            "tool": "write_check",
+            "if": "Write(**/*.md)",
+            "input": {
+              "tool_name": "${tool_name}",
+              "tool_input": "${tool_input}"
+            },
+            "timeout": 15
+          },
+          {
+            "type": "mcp_tool",
+            "server": "Tindre",
+            "tool": "write_check",
+            "if": "Write(**/*.md)",
+            "input": {
+              "tool_name": "${tool_name}",
+              "tool_input": "${tool_input}"
+            },
+            "timeout": 15
+          },
+          {
+            "type": "mcp_tool",
+            "server": "plugin:tindre:tindre",
+            "tool": "write_check",
+            "if": "Write(**/*.mdx)",
+            "input": {
+              "tool_name": "${tool_name}",
+              "tool_input": "${tool_input}"
+            },
+            "timeout": 15
+          },
+          {
+            "type": "mcp_tool",
+            "server": "claude.ai Tindre",
+            "tool": "write_check",
+            "if": "Write(**/*.mdx)",
+            "input": {
+              "tool_name": "${tool_name}",
+              "tool_input": "${tool_input}"
+            },
+            "timeout": 15
+          },
+          {
+            "type": "mcp_tool",
+            "server": "Tindre",
+            "tool": "write_check",
+            "if": "Write(**/*.mdx)",
+            "input": {
+              "tool_name": "${tool_name}",
+              "tool_input": "${tool_input}"
+            },
+            "timeout": 15
+          },
+          {
+            "type": "mcp_tool",
+            "server": "plugin:tindre:tindre",
+            "tool": "write_check",
+            "if": "Write(**/*.html)",
+            "input": {
+              "tool_name": "${tool_name}",
+              "tool_input": "${tool_input}"
+            },
+            "timeout": 15
+          },
+          {
+            "type": "mcp_tool",
+            "server": "claude.ai Tindre",
+            "tool": "write_check",
+            "if": "Write(**/*.html)",
+            "input": {
+              "tool_name": "${tool_name}",
+              "tool_input": "${tool_input}"
+            },
+            "timeout": 15
+          },
+          {
+            "type": "mcp_tool",
+            "server": "Tindre",
+            "tool": "write_check",
+            "if": "Write(**/*.html)",
+            "input": {
+              "tool_name": "${tool_name}",
+              "tool_input": "${tool_input}"
+            },
+            "timeout": 15
+          },
+          {
+            "type": "mcp_tool",
+            "server": "plugin:tindre:tindre",
+            "tool": "write_check",
             "if": "Edit(**/*.md)",
             "input": {
               "tool_name": "${tool_name}",
@@ -133,39 +232,6 @@
             "server": "Tindre",
             "tool": "write_check",
             "if": "Edit(**/*.mdx)",
-            "input": {
-              "tool_name": "${tool_name}",
-              "tool_input": "${tool_input}"
-            },
-            "timeout": 15
-          },
-          {
-            "type": "mcp_tool",
-            "server": "plugin:tindre:tindre",
-            "tool": "write_check",
-            "if": "Edit(**/*.txt)",
-            "input": {
-              "tool_name": "${tool_name}",
-              "tool_input": "${tool_input}"
-            },
-            "timeout": 15
-          },
-          {
-            "type": "mcp_tool",
-            "server": "claude.ai Tindre",
-            "tool": "write_check",
-            "if": "Edit(**/*.txt)",
-            "input": {
-              "tool_name": "${tool_name}",
-              "tool_input": "${tool_input}"
-            },
-            "timeout": 15
-          },
-          {
-            "type": "mcp_tool",
-            "server": "Tindre",
-            "tool": "write_check",
-            "if": "Edit(**/*.txt)",
             "input": {
               "tool_name": "${tool_name}",
               "tool_input": "${tool_input}"
