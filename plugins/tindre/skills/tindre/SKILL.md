@@ -27,11 +27,12 @@ its Knowledge (how things are). Use it so the work follows them, without the per
 
 ## Check finished work only
 
-Run Tindre's `standards_check` only on finished work that will be sent, shared or published: an
-email or message before it goes, an offer, a tender, a document or an artifact, inside the
-organization too. Run it when the person asks, or once before you hand such work over as final.
-Never check your answers in the conversation, notes for the person, or work in progress, and never
-check every turn: Standards found with `query` already shape the work as you write it.
+Run Tindre's `standards_check` by yourself only on finished work that will be sent, shared or
+published: an email or message before it goes, an offer, a tender, a document or an artifact,
+inside the organization too, and then once, before you hand it over as final. When the person
+asks for a check, check what they name, a draft included. Unasked, never check your answers in the
+conversation, notes for the person or work in progress, and never check every turn: Standards found
+with `query` already shape the work as you write it.
 
 Pass the text as `text` with a short `purpose`. Read the result yourself and keep what you show
 short: the sentences to change and the Standard behind each, not the whole result. Follow
