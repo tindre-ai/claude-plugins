@@ -25,21 +25,20 @@ its Knowledge (how things are). Use it so the work follows them, without the per
    Tindre that applies and that you can read, rather than filling the gap with general practice.
 4. Skip Tindre for small talk, general knowledge and questions about Claude itself.
 
-## Check what others will act on
+## Check finished work only
 
-When you write text that other people will send, publish, sign or act on, check it with Tindre's
-`standards_check` (`standards.check`) before you show it, whatever its length. That covers an email
-or offer, but also a short internal message, a decision or an instruction to colleagues ("Vi frigir
-batch 2311 i dag"), and text the person dictates word for word. Short is not safe: a one-line
-message can break a rule. Pass the text as `text`, with `purpose`, and read the findings with
-`standards_check_status` until the check is completed. Do not skip it because `query` found nothing
-or the hook added no note. Skip it only for text only the person will read.
+Run Tindre's `standards_check` by yourself only on finished work that will be sent, shared or
+published: an email or message before it goes, an offer, a tender, a document or an artifact,
+inside the organization too, and then once, before you hand it over as final. When the person
+asks for a check, check what they name, a draft included. Unasked, never check your answers in the
+conversation, notes for the person or work in progress, and never check every turn: Standards found
+with `query` already shape the work as you write it.
 
-When the check finds a deviation and suggests a text, the draft you show uses the suggested text. If
-you cannot use it, mark that sentence plainly as not ready to send. Say in one line what you changed
-and why ("Endret «i uke 51» til … fordi Endring av resept eller emballasje krever seks ukers
-varsel"). Never keep the breaching sentence as if the check had not happened, and never send
-anything: the person decides.
+Pass the text as `text` with a short `purpose`. Read the result yourself and keep what you show
+short: the sentences to change and the Standard behind each, not the whole result. Follow
+`standards_check_status` until the check is completed; call it a pass only when the verdict says
+«Følger standardene». When a finding suggests a text, use it in the draft, or mark that sentence as
+not ready. Say in one line what you changed and why. Never send anything: the person decides.
 
 ## Change records the way the organization agreed
 
@@ -66,12 +65,17 @@ person responsible only when someone asks who to contact.
 
 ## Suggesting a new Standard
 
-When the conversation clearly shows something should be agreed once (the same thing decided case by
-case, "we don't really have a rule for this", answers that conflict), offer once to suggest it. Ask
-first; never create or send anything without the person's yes.
+When a person states how the organization does something ("vi gjør alltid …", "our rule is …"), look
+in Tindre first with `query`. If Tindre does not hold it yet, report it to the Area that answers for
+it with `reports.create`: reason `wrong` on the Standard it contradicts, else reason `missing` with
+`area_id` and a short topic, the rule in the person's words as the note. The person sends it from
+the approval card; say in one line which Area it goes to, and carry on with the task. Never write a
+Standard draft for it yourself.
+
+When the conversation shows something should be agreed once without anyone having stated it (the
+same thing decided case by case, "we don't really have a rule for this", answers that conflict),
+offer once to suggest it. Ask first.
 
 - Find where it belongs with `query`, or the Areas.
-- Someone else is responsible: offer to tell them through Tindre (`reports.create` on the nearest
-  Standard or Knowledge in that Area), or say who to ask.
-- The person is responsible themselves, or nobody is: offer to save a draft Standard
-  (`standards.create` with `captured: true` and no owner), and say in one line that you did.
+- Someone else is responsible for the area: offer to tell them through Tindre (`reports.create` on
+  the nearest Standard or Knowledge in that Area), or say who to ask.
