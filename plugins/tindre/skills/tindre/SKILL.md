@@ -53,9 +53,11 @@ person responsible only when someone asks who to contact.
 ## Suggesting a new Standard
 
 When a person states how the organization does something ("vi gjør alltid …", "our rule is …"), look
-in Tindre first with `query`. If Tindre does not hold it yet, save a draft Standard right away
-(`standards_create` with `captured: true` and no owner) and tell the person in one line that you
-did. Never publish it, and carry on with the task.
+in Tindre first with `query`. If Tindre does not hold it yet, report it to the Area that answers for
+it with `reports.create`: reason `wrong` on the Standard it contradicts, else reason `missing` with
+`area_id` and a short topic, the rule in the person's words as the note. The person sends it from
+the approval card; say in one line which Area it goes to, and carry on with the task. Never write a
+Standard draft for it yourself.
 
 When the conversation shows something should be agreed once without anyone having stated it (the
 same thing decided case by case, "we don't really have a rule for this", answers that conflict),
