@@ -35,6 +35,20 @@ Each person signs in to Tindre once, with their own Tindre account, through Tind
 Claude Code, sign in to the plugin's Tindre server under `/mcp`; in the Claude app, connect Tindre
 from the Connectors tab. Claude sees only what that person may read in Tindre.
 
+## How it connects
+
+The hooks use the organization's Tindre connector where it is connected (the Claude app, Cowork and
+cloud sessions), and the plugin's own Tindre server in Claude Code once you have signed in under
+`/mcp`. A cloud environment that should use the plugin's own server must allow `api.tindre.app` in
+its network settings.
+
+## Checking a text
+
+`/tindre:check` checks the text or file you name, or Claude's latest draft, against your Standards.
+Claude also checks a draft others will act on by itself, and after Claude writes with a tool, Tindre
+may add check marks. The check never blocks: Claude fixes the text or tells you which sentence is
+not ready.
+
 ## Links
 
 [Privacy](https://tindre.ai/legal/privacy) · [Terms](https://tindre.ai/legal/terms) ·
