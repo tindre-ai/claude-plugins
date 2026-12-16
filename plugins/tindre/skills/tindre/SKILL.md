@@ -25,21 +25,19 @@ its Knowledge (how things are). Use it so the work follows them, without the per
    Tindre that applies and that you can read, rather than filling the gap with general practice.
 4. Skip Tindre for small talk, general knowledge and questions about Claude itself.
 
-## Check what others will act on
+## Check finished work only
 
-When you write text that other people will send, publish, sign or act on, check it with Tindre's
-`standards_check` (`standards.check`) before you show it, whatever its length. That covers an email
-or offer, but also a short internal message, a decision or an instruction to colleagues ("Vi frigir
-batch 2311 i dag"), and text the person dictates word for word. Short is not safe: a one-line
-message can break a rule. Pass the text as `text`, with `purpose`, and read the findings with
-`standards_check_status` until the check is completed. Do not skip it because `query` found nothing
-or the hook added no note. Skip it only for text only the person will read.
+Run Tindre's `standards_check` only on finished work that will be sent, shared or published: an
+email or message before it goes, an offer, a tender, a document or an artifact, inside the
+organization too. Run it when the person asks, or once before you hand such work over as final.
+Never check your answers in the conversation, notes for the person, or work in progress, and never
+check every turn: Standards found with `query` already shape the work as you write it.
 
-When the check finds a deviation and suggests a text, the draft you show uses the suggested text. If
-you cannot use it, mark that sentence plainly as not ready to send. Say in one line what you changed
-and why ("Endret «i uke 51» til … fordi Endring av resept eller emballasje krever seks ukers
-varsel"). Never keep the breaching sentence as if the check had not happened, and never send
-anything: the person decides.
+Pass the text as `text` with a short `purpose`. Read the result yourself and keep what you show
+short: the sentences to change and the Standard behind each, not the whole result. Follow
+`standards_check_status` until the check is completed; call it a pass only when the verdict says
+«Følger standardene». When a finding suggests a text, use it in the draft, or mark that sentence as
+not ready. Say in one line what you changed and why. Never send anything: the person decides.
 
 ## How to show Tindre
 
@@ -50,14 +48,6 @@ each Standard (linked to it) and its Area:
 
 Nothing more: no version or revision numbers, no ids, no descriptions, no "Tindre says". Name the
 person responsible only when someone asks who to contact.
-
-## After a write
-
-After you write text with a tool, a Tindre note with check marks may arrive beside the tool result.
-For a draft, a document, an issue or a file you can still edit, fix the text with the suggested
-wording and save it again, or tell the person which sentence is not ready. Say in one line what you
-changed. For a message that was already sent, never send a corrected one: tell the person what was
-sent and which sentence may break a Standard, and let them decide what to do.
 
 ## Suggesting a new Standard
 
