@@ -1,0 +1,21 @@
+# Checks that the plugin's manifest files parse and that main carries no hook, which the directory
+# accepts only from Verified organizations.
+name: Check plugin
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Manifests parse
+        run: |
+          for f in .claude-plugin/marketplace.json plugins/tindre/.claude-plugin/plugin.json plugins/tindre/.mcp.json; do
+            python3 -m json.tool "$f" > /dev/null
+          done
+      - name: No hook
+        run: test ! -e plugins/tindre/hooks
