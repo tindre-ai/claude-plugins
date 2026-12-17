@@ -9,7 +9,7 @@
     {
       "name": "tindre",
       "source": "./plugins/tindre",
-      "description": "The operating system for AI in your organization, in Claude.",
+      "description": "Claude follows your organization's Standards and Knowledge from Tindre when the work calls for it.",
       "category": "productivity"
     }
   ]
