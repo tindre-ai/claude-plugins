@@ -1,13 +1,22 @@
 #!/usr/bin/env bash
-# Builds the plugin directory's copy of the plugin into the "directory" branch: main without the
-# hook, since the directory accepts hooks only from Verified organizations. The zip and the Claude
-# Code marketplace keep reading main, hook included.
+# Builds the "directory" branch, the source the plugin directory lists. The directory accepts
+# hooks only from Verified organizations, so DIRECTORY_HOOKS=strip builds main without the hook
+# and DIRECTORY_HOOKS=keep makes the branch main as it is. The zip and the Claude Code
+# marketplace read main, hook included.
 #
-# Usage: scripts/directory-variant.sh [ref]   (ref defaults to origin/main)
-# Then: git push origin directory
+# Usage: DIRECTORY_HOOKS=strip|keep scripts/directory-variant.sh [ref]   (ref defaults to origin/main)
+# Then: git push -f origin directory
 set -euo pipefail
 
 ref="${1:-origin/main}"
+hooks="${DIRECTORY_HOOKS:-}"
+case "$hooks" in
+  strip | keep) ;;
+  *)
+    echo "DIRECTORY_HOOKS must be strip or keep; nothing is chosen for you" >&2
+    exit 2
+    ;;
+esac
 root="$(git rev-parse --show-toplevel)"
 work="$(mktemp -d)"
 trap 'git -C "$root" worktree remove --force "$work" >/dev/null 2>&1 || true' EXIT
@@ -15,6 +24,12 @@ trap 'git -C "$root" worktree remove --force "$work" >/dev/null 2>&1 || true' EX
 git -C "$root" fetch -q origin main
 git -C "$root" worktree add -q --detach "$work" "$ref"
 cd "$work"
+
+if [ "$hooks" = keep ]; then
+  git -C "$root" branch -f --no-track directory "$ref"
+  echo "directory branch now at $(git rev-parse --short "$ref"), main as it is, hook included"
+  exit 0
+fi
 
 git rm -q -r plugins/tindre/hooks
 python3 - <<'PY'
