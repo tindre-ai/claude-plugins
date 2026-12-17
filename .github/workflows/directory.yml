@@ -1,6 +1,6 @@
-# Rebuilds the directory branch from main after every push to main, so the plugin directory's
-# hook-free copy never falls behind. Remove once the organization is Verified and the listing
-# points at main.
+# Rebuilds the directory branch, the source the plugin directory lists, after every push to main.
+# The repository variable DIRECTORY_HOOKS decides the hook: strip while the organization is not
+# Verified, keep once it is. The listing stays on the directory branch either way.
 name: Directory branch
 on:
   push:
@@ -19,8 +19,10 @@ jobs:
         with:
           fetch-depth: 0
       - name: Build and push
+        env:
+          DIRECTORY_HOOKS: ${{ vars.DIRECTORY_HOOKS }}
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           bash scripts/directory-variant.sh origin/main
           git push -f origin directory
