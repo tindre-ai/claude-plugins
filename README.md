@@ -37,7 +37,7 @@ from the Connectors tab. Claude sees only what that person may read in Tindre.
 
 ## How it connects
 
-The hook uses the organization's Tindre connector where it is connected (the Claude app and
+Claude uses the organization's Tindre connector where it is connected (the Claude app and
 cloud sessions), and the plugin's own Tindre server in Claude Code once you have signed in under
 `/mcp`. A cloud environment that should use the plugin's own server must allow `api.tindre.app` in
 its network settings.
