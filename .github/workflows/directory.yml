@@ -1,0 +1,26 @@
+# Rebuilds the directory branch from main after every push to main, so the plugin directory's
+# hook-free copy never falls behind. Remove once the organization is Verified and the listing
+# points at main.
+name: Directory branch
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: directory-branch
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Build and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          bash scripts/directory-variant.sh origin/main
+          git push -f origin directory
