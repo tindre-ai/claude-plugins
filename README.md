@@ -6,7 +6,7 @@ With this plugin, Claude checks your organization's Standards and Knowledge in
 [Tindre](https://www.tindre.ai/en) when the work calls for it, such as writing an offer, an email or
 a document, or answering how your company does something. When a Standard applies, Claude follows it
 and names it in one short line, linked to Tindre; when nothing applies, Claude says nothing about
-Tindre. It works in Claude chat, Cowork and Claude Code. Your organization needs a Tindre account.
+Tindre. It works in Claude chat and Claude Code. Your organization needs a Tindre account.
 
 ## Install
 
@@ -17,7 +17,7 @@ Tindre. It works in Claude chat, Cowork and Claude Code. Your organization needs
 /plugin install tindre@tindre
 ```
 
-**Claude app, for an organization** (Team and Enterprise; an Owner, with Cowork and Skills on)
+**Claude app, for an organization** (Team and Enterprise; an Owner, with Skills on)
 
 1. Download [`tindre.zip`](https://github.com/tindre-ai/claude-plugins/releases/latest/download/tindre.zip).
 2. **Organization settings → Plugins & skills → Add → Upload a plugin**, and upload the zip.
@@ -37,7 +37,7 @@ from the Connectors tab. Claude sees only what that person may read in Tindre.
 
 ## How it connects
 
-The hook uses the organization's Tindre connector where it is connected (the Claude app, Cowork and
+The hook uses the organization's Tindre connector where it is connected (the Claude app and
 cloud sessions), and the plugin's own Tindre server in Claude Code once you have signed in under
 `/mcp`. A cloud environment that should use the plugin's own server must allow `api.tindre.app` in
 its network settings.
