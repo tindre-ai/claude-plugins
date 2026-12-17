@@ -3,7 +3,7 @@
   "displayName": "Tindre",
   "version": "0.2.1",
   "description": "The operating system for AI in your organization, in Claude.",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "Tindre AS",
     "url": "https://www.tindre.ai/en"
