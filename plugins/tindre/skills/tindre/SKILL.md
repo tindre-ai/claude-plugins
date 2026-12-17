@@ -12,9 +12,7 @@ its Knowledge (how things are). Use it so the work follows them, without the per
    the task, with `purpose` and `task`. Go straight to `query`: no `me.context`, `search` or Area
    lookup first. This holds for a short question about the organization's own products,
    ingredients, processes, suppliers or rules as much as for a writing task: do not answer such a
-   question from general knowledge first. The hook stays quiet on short messages, so the
-   lookup is yours to make. If a Tindre note beside the message already names what applies,
-   start from that.
+   question from general knowledge first.
 2. If something applies, follow it. The top Standard in `query`'s result arrives opened: use it as
    it is, unless it is marked truncated. Open other Standards only when they bear on the question,
    and then all of them in one `read_standards` call with every id, and fold the rules that apply
