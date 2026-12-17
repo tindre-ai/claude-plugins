@@ -1,24 +1,12 @@
 {
   "name": "tindre",
-  "displayName": "Tindre",
   "version": "0.2.1",
-  "description": "The operating system for AI in your organization, in Claude.",
-  "icon": "./.claude-plugin/icon.png",
+  "description": "Claude follows your organization's Standards and Knowledge from Tindre when the work calls for it.",
   "author": {
     "name": "Tindre AS",
     "url": "https://www.tindre.ai/en"
   },
   "homepage": "https://www.tindre.ai/en",
-  "documentationUrl": "https://github.com/tindre-ai/claude-plugins#readme",
-  "supportUrl": "https://www.tindre.ai/support",
-  "privacyPolicyUrl": "https://tindre.ai/legal/privacy",
-  "termsOfServiceUrl": "https://tindre.ai/legal/terms",
-  "keywords": [
-    "standards",
-    "knowledge",
-    "areas",
-    "tindre"
-  ],
   "repository": "https://github.com/tindre-ai/claude-plugins",
   "license": "MIT"
 }
