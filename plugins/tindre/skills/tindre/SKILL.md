@@ -8,17 +8,19 @@ description: Look in Tindre before you write or answer anything about this organ
 Tindre holds this organization's Standards (agreed ways of doing things, each owned by an Area) and
 its Knowledge (how things are). Use it so the work follows them, without the person having to ask.
 
-1. Before you write or answer, call Tindre's `query` with one to three short questions about the
-   task, with `purpose` and `task`. This holds for a short question about the organization's own
-   products, ingredients, processes, suppliers or rules as much as for a writing task: do not answer
-   such a question from general knowledge first. The hook stays quiet on short messages, so the
+1. Before you write or answer, call Tindre's `query` once, with one to three short questions about
+   the task, with `purpose` and `task`. Go straight to `query`: no `me.context`, `search` or Area
+   lookup first. This holds for a short question about the organization's own products,
+   ingredients, processes, suppliers or rules as much as for a writing task: do not answer such a
+   question from general knowledge first. The hook stays quiet on short messages, so the
    lookup is yours to make. If a Tindre note beside the message already names what applies,
    start from that.
-2. If something applies, open it with `read_standards` before you rely on it, and follow it. When
-   `query` (or a Tindre note beside the message) points at more than one Standard that bears on the
-   question, open all of them in one `read_standards` call with every id, and fold the rules that
-   apply into one answer. A new supplier, for example, may touch both the supplier Standard and the
-   one on changing a recipe or packaging. Never tell the person you have not read a Standard you
+2. If something applies, follow it. The top Standard in `query`'s result arrives opened: use it as
+   it is, unless it is marked truncated. Open other Standards only when they bear on the question,
+   and then all of them in one `read_standards` call with every id, and fold the rules that apply
+   into one answer. A new supplier, for example, may touch both the supplier Standard and the one
+   on changing a recipe or packaging. A simple question needs no more than `query`, or `query` and
+   one `read_standards`. Never tell the person you have not read a Standard you
    have a pointer to: read it first.
 3. If nothing applies, say nothing about Tindre. Never add "no Standard found" or similar, unless
    the person asked what the organization's rule is: then say plainly that you found no Standard in
