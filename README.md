@@ -4,8 +4,8 @@ The operating system for AI in your organization, in Claude.
 
 With this plugin, Claude checks your organization's Standards and Knowledge in
 [Tindre](https://www.tindre.ai/en) when the work calls for it, such as writing an offer, an email or
-a document, or answering how your company does something. When a Standard applies, Claude follows it
-and names it in one short line, linked to Tindre; when nothing applies, Claude says nothing about
+a document, or answering how your company does something. When a Standard applies, Claude uses it as
+reference for the work you asked for and names it in one short line, linked to Tindre; when nothing applies, Claude says nothing about
 Tindre. It works in Claude chat and Claude Code. Your organization needs a Tindre account.
 
 ## Install
