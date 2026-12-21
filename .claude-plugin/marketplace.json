@@ -9,7 +9,7 @@
     {
       "name": "tindre",
       "source": "./plugins/tindre",
-      "description": "Claude uses your organization's Standards and Knowledge from Tindre when the work calls for it.",
+      "description": "Claude uses your organization's Standards and Library in Tindre as reference for your work.",
       "category": "productivity"
     }
   ]
