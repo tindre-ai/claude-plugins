@@ -1,6 +1,6 @@
 ---
 name: tindre
-description: Look in Tindre before you write or answer anything about this organization's own work, in Norwegian or English. Writing - an offer, an email or reply, a report, a document, a plan, a post, a message to colleagues, anything others will send or act on. Questions - what our products contain ("Inneholder X nøtter?"), our ingredients, processes, suppliers, prices, templates, who decides, what the rule is, and what to do in a situation ("Vi fant en batch med feil vekt, hva gjør vi?", "Kan vi bruke en ny leverandør?"). Even a short question counts. Finds the Standards and Knowledge that apply. Not for small talk or general knowledge.
+description: Use for any message about the person's work at their organization, in Norwegian or English, before answering - writing (an offer, email, reply, report, document, plan, post, message to colleagues), deciding or planning something, answering a customer, and questions about how we do things here - our products, prices, processes, suppliers, templates, tools, IT, HR, travel, expenses, security, who decides, what the rule is, what to do in a situation ("Inneholder X nøtter?", "Kan vi bruke en ny leverandør?", "Where are our logo files?"). Even a short question counts; when unsure whether the organization has a rule, look. Finds the Standards and Knowledge that apply. Not for small talk, general knowledge or questions about Claude itself.
 ---
 
 # Use the organization's agreed ways of working as reference

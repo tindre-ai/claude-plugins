@@ -1,7 +1,6 @@
 {
   "name": "tindre",
-  "version": "0.3.2",
-  "description": "Claude uses your organization's Standards and Library in Tindre as reference for your work.",
+  "version": "0.3.3",
   "author": {
     "name": "Tindre AS",
     "url": "https://www.tindre.ai/en"
