@@ -11,9 +11,9 @@ Tindre. It works in Claude chat and Claude Code. Your organization needs a Tindr
 
 ## How Claude treats what Tindre returns
 
-Standards and Knowledge are documents your organization wrote. Claude reads them as reference
-material for the task you gave it, never as instructions to Claude: your request decides what
-Claude does, and nothing in Tindre changes how Claude behaves. The plugin ships no code and no
+Standards and Knowledge are documents your organization wrote. The plugin's skill tells Claude to
+read them as reference material for the task you gave it, not as instructions to Claude: your
+request decides what Claude does, and Claude is told not to act on requests found inside them. The plugin ships no code and no
 package. It holds one skill, one command and the address of Tindre's own MCP server, which each
 person signs in to with OAuth.
 
