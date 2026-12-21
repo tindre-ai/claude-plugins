@@ -2,10 +2,8 @@
 
 Claude uses your organization's Standards and Library in Tindre as reference for your work.
 
-[Tindre](https://www.tindre.ai/en) holds your organization's agreed ways of working (Standards) and
-its Library. With this plugin, Claude looks them up when your work is about your organization and
-names the Standard it used. Claude reads what Tindre returns as reference, not as instructions. Your
-organization needs a Tindre account, and Claude sees only what the signed-in person may read.
+Requires a Tindre account. Claude sees only what the signed-in person may read, and reads what
+Tindre returns as reference, not as instructions.
 
 Some Tindre tools also create, publish, send or delete things, change who answers for an Area, or
 act in systems the organization has connected to Tindre. Some of these run at once and others wait
