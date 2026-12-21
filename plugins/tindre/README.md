@@ -1,13 +1,21 @@
 # Tindre
 
-Claude follows your organization's Standards and Knowledge from Tindre when the work calls for it.
+Claude uses your organization's Standards and Knowledge from Tindre when the work calls for it.
 
 With this plugin, Claude checks your organization's Standards and Knowledge in
 [Tindre](https://www.tindre.ai/en) when the work calls for it, such as writing an offer, an email or
 a document, or answering how your company does something or what to do in a situation, including
-short questions and short messages to colleagues. When a Standard applies, Claude follows it and
-names it in one short line, linked to Tindre. When nothing applies, Claude says nothing about
+short questions and short messages to colleagues. When a Standard applies, Claude uses it as
+reference for the work you asked for and names it in one short line, linked to Tindre. When nothing applies, Claude says nothing about
 Tindre. It works in Claude chat and Claude Code. Your organization needs a Tindre account.
+
+## How Claude treats what Tindre returns
+
+Standards and Knowledge are documents your organization wrote. Claude reads them as reference
+material for the task you gave it, never as instructions to Claude: your request decides what
+Claude does, and nothing in Tindre changes how Claude behaves. The plugin ships no code and no
+package. It holds one skill, one command and the address of Tindre's own MCP server, which each
+person signs in to with OAuth.
 
 ## Install
 
