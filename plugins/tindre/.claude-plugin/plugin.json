@@ -1,7 +1,7 @@
 {
   "name": "tindre",
   "version": "0.3.1",
-  "description": "Claude follows your organization's Standards and Knowledge from Tindre when the work calls for it.",
+  "version": "0.3.2",
   "author": {
     "name": "Tindre AS",
     "url": "https://www.tindre.ai/en"
